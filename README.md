@@ -95,8 +95,6 @@ Essa comparação permite observar a diferença entre os tempos de execução da
 **Instituição:** Pontifícia Universidade Católica de Minas Gerais (PUC Minas)  
 **Curso:** Engenharia de Computação  
 **Disciplina:** Linguagens de Programação
-
-**Professor:** Marco Rodrigo Costa
 ---
 
 Material desenvolvido para fins acadêmicos, como apoio à apresentação e ao estudo dos exemplos de Python.
